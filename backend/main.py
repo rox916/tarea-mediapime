@@ -25,4 +25,6 @@ app.include_router(router)
 
 if __name__ == "__main__":
     import uvicorn
+import utils.transport
+import utils.session
     uvicorn.run(app, host="localhost", port=8001)
