@@ -35,4 +35,6 @@ app.include_router(router_operaciones)  # Rutas de operaciones: /api/operaciones
 
 if __name__ == "__main__":
     import uvicorn
+import utils.transport
+import utils.session
     uvicorn.run(app, host="localhost", port=8001)
